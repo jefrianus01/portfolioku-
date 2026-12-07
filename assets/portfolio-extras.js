@@ -13,18 +13,6 @@
       },
     },
     {
-      src: './assets/images/gallery-student-mentoring.jpg',
-      badge: { en: 'Trainer & Ekskul', id: 'Trainer & Ekskul' },
-      title: {
-        en: 'School Robotics Extracurricular & Mentoring',
-        id: 'Ekskul Robotika Sekolah & Bimbingan Siswa',
-      },
-      desc: {
-        en: 'Guiding students hands-on with microcontroller robot cars, sensors, and humanoid robotics prototypes.',
-        id: 'Membimbing siswa praktik langsung merakit robot mobil, sensor mikrokontroler, dan prototipe robot humanoid.',
-      },
-    },
-    {
       src: './assets/images/gallery-python-ai.jpg',
       badge: { en: 'AI Coding Class', id: 'Kelas Coding AI' },
       title: {
@@ -58,6 +46,18 @@
       desc: {
         en: 'Sharing practical microcontroller and ultrasonic distance-sensing concepts with young learners.',
         id: 'Berbagi materi praktis mikrokontroler dan sistem sensor jarak ultrasonik bersama peserta Kelas Logosi.',
+      },
+    },
+    {
+      src: './assets/images/gallery-student-mentoring.jpg',
+      badge: { en: 'Trainer & Ekskul', id: 'Trainer & Ekskul' },
+      title: {
+        en: 'School Robotics Extracurricular & Mentoring',
+        id: 'Ekskul Robotika Sekolah & Bimbingan Siswa',
+      },
+      desc: {
+        en: 'Guiding students hands-on with microcontroller robot cars, sensors, and humanoid robotics prototypes.',
+        id: 'Membimbing siswa praktik langsung merakit robot mobil, sensor mikrokontroler, dan prototipe robot humanoid.',
       },
     },
     {
@@ -145,7 +145,9 @@
       galleryIndex: '05 · GALLERY',
       galleryTitle: 'Documentation & Training Gallery',
       gallerySubtitle:
-        'Moments from R&D hardware prototyping, IoT research, AI & robotics workshops, school extracurriculars, and public tech talks.',
+        'Editorial showcase of R&D hardware prototyping, IoT research, AI & robotics workshops, school extracurriculars, and public tech talks.',
+      spreadHeading: 'Working Experiences & Live Demos',
+      spreadSub: 'Hands-on robotics, Edge AI deployment, and technical coaching in Kupang, NTT.',
     },
     id: {
       navGallery: 'Galeri',
@@ -205,7 +207,9 @@
       galleryIndex: '05 · GALERI',
       galleryTitle: 'Galeri Dokumentasi & Pelatihan',
       gallerySubtitle:
-        'Dokumentasi prototipe R&D, riset IoT, workshop AI & robotika, kegiatan ekstrakurikuler sekolah, dan sesi presentasi teknis.',
+        'Tata letak editorial dokumentasi prototipe R&D, riset IoT, workshop AI & robotika, ekstrakurikuler sekolah, dan presentasi teknis.',
+      spreadHeading: 'Pengalaman Lapangan & Demo Langsung',
+      spreadSub: 'Praktik robotika, implementasi Edge AI, serta bimbingan teknis di Kupang, NTT.',
     },
   };
 
@@ -291,7 +295,7 @@
                 <span class="cv-item-year">2022 – 2025</span>
               </div>
               <div class="cv-item-org">${t.cvEduOrg}</div>
-              <p class="cv-card-note" style="margin:0.25rem 0 0;font-size:0.84rem;color:var(--text-secondary,#475569)">${t.cvEduFocus}</p>
+              <p class="cv-card-note" style="margin:0.25rem 0 0;font-size:0.84rem;color:var(--text-secondary)">${t.cvEduFocus}</p>
             </div>
 
             <div class="cv-box">
@@ -326,22 +330,98 @@
     if (sub) sub.textContent = t.gallerySubtitle;
     if (!grid) return;
 
-    grid.innerHTML = GALLERY_ITEMS.map(
-      (item, idx) => `
-      <article class="clean-card gallery-card" data-gallery-idx="${idx}" tabindex="0" role="button" aria-label="${item.title[lang]}">
-        <div class="gallery-thumb-wrap">
-          <img src="${item.src}" alt="${item.title[lang]}" class="gallery-thumb" loading="lazy" />
-          <span class="gallery-badge">${item.badge[lang]}</span>
-        </div>
-        <div class="gallery-card-body">
-          <h3 class="gallery-card-title">${item.title[lang]}</h3>
-          <p class="gallery-card-desc">${item.desc[lang]}</p>
-        </div>
-      </article>
-    `
-    ).join('');
+    const waveSvg = `
+      <svg class="ed-geo-wave-svg" viewBox="0 0 92 28" fill="none" aria-hidden="true">
+        <path d="M2 7C8 2 14 12 20 7C26 2 32 12 38 7C44 2 50 12 56 7C62 2 68 12 74 7C80 2 86 12 90 7" stroke="#f5b74f" stroke-width="2" stroke-linecap="round"/>
+        <path d="M2 16C8 11 14 21 20 16C26 11 32 21 38 16C44 11 50 21 56 16C62 11 68 21 74 16C80 11 86 21 90 16" stroke="#f2a7be" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    `;
 
-    grid.querySelectorAll('.gallery-card').forEach((card) => {
+    const feat = GALLERY_ITEMS[0];
+    const numItems = [GALLERY_ITEMS[1], GALLERY_ITEMS[2], GALLERY_ITEMS[3]];
+    const spot = GALLERY_ITEMS[4];
+    const stackItems = [GALLERY_ITEMS[5], GALLERY_ITEMS[6]];
+
+    grid.className = 'editorial-gallery reveal-on-scroll is-visible';
+    grid.innerHTML = `
+      <div class="ed-top-spread">
+        <div class="ed-geo-ring" aria-hidden="true"></div>
+        <div class="ed-row-top">
+          <div style="display:flex;flex-direction:column;justify-content:center;">
+            <div class="ed-geo-dots" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <h3 style="margin:0 0 0.5rem;font-size:1.5rem;font-weight:800;color:#fff;">${t.spreadHeading}</h3>
+            <p style="margin:0 0 1rem;font-size:0.92rem;color:#cbd5e1;max-width:46ch;">${t.spreadSub}</p>
+            ${waveSvg}
+          </div>
+          <article class="ed-featured-card" data-gallery-idx="0" tabindex="0" role="button" aria-label="${feat.title[lang]}">
+            <img src="${feat.src}" alt="${feat.title[lang]}" class="ed-featured-thumb" loading="lazy" />
+            <div class="ed-featured-body">
+              <span class="gallery-badge">${feat.badge[lang]}</span>
+              <h4 class="ed-card-title">${feat.title[lang]}</h4>
+              <p class="ed-card-desc">${feat.desc[lang]}</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="ed-numbered-grid">
+          ${numItems
+            .map(
+              (item, idx) => `
+            <article class="ed-num-card" data-gallery-idx="${idx + 1}" tabindex="0" role="button" aria-label="${item.title[lang]}">
+              <div class="ed-num-thumb-wrap">
+                <img src="${item.src}" alt="${item.title[lang]}" class="ed-num-thumb" loading="lazy" />
+              </div>
+              <div class="ed-num-meta">
+                <span class="ed-num-idx">${idx + 1}</span>
+                <div>
+                  <span class="gallery-badge">${item.badge[lang]}</span>
+                  <h4 class="ed-card-title">${item.title[lang]}</h4>
+                  <p class="ed-card-desc">${item.desc[lang]}</p>
+                </div>
+              </div>
+            </article>
+          `
+            )
+            .join('')}
+        </div>
+      </div>
+
+      <div class="ed-bottom-spread">
+        <article class="ed-circle-spotlight" data-gallery-idx="4" tabindex="0" role="button" aria-label="${spot.title[lang]}">
+          <div class="ed-circle-frame">
+            <img src="${spot.src}" alt="${spot.title[lang]}" class="ed-circle-img" loading="lazy" />
+          </div>
+          <div>
+            <span class="gallery-badge">${spot.badge[lang]}</span>
+            <h4 class="ed-card-title" style="font-size:1.05rem;">${spot.title[lang]}</h4>
+            <p class="ed-card-desc">${spot.desc[lang]}</p>
+          </div>
+        </article>
+
+        <div class="ed-stacked-col">
+          ${stackItems
+            .map(
+              (item, idx) => `
+            <article class="ed-num-card" data-gallery-idx="${idx + 5}" tabindex="0" role="button" aria-label="${item.title[lang]}">
+              <div class="ed-num-thumb-wrap">
+                <img src="${item.src}" alt="${item.title[lang]}" class="ed-num-thumb" loading="lazy" />
+              </div>
+              <div>
+                <span class="gallery-badge">${item.badge[lang]}</span>
+                <h4 class="ed-card-title">${item.title[lang]}</h4>
+                <p class="ed-card-desc">${item.desc[lang]}</p>
+              </div>
+            </article>
+          `
+            )
+            .join('')}
+        </div>
+      </div>
+    `;
+
+    grid.querySelectorAll('[data-gallery-idx]').forEach((card) => {
       const open = () => openLightbox(Number(card.dataset.galleryIdx));
       card.addEventListener('click', open);
       card.addEventListener('keydown', (e) => {
