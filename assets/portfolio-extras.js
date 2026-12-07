@@ -104,6 +104,7 @@
       cvExp1Bullets: [
         'Designing IoT & robotics prototypes, Edge AI vision systems, and Docker/Laravel/React web platforms.',
         'Teaching Robotics & AI across school extracurriculars (ekskul), student project mentoring, and private classes.',
+        'Mentored an international research project with a Master’s (S2) student from London, developing a Smart Trash Bin AI smart device within 1 month.',
       ],
       cvExp2Role: 'Research Assistant (Asisten Peneliti)',
       cvExp2Org: 'Lab Embedded Politeknik Negeri Kupang',
@@ -166,6 +167,7 @@
       cvExp1Bullets: [
         'Merancang prototipe IoT & robotika, sistem Edge AI, serta platform web berbasis Laravel, React, dan Docker.',
         'Mengajar Robotika & AI mulai dari ekstrakurikuler (ekskul) sekolah, bimbingan project, hingga kelas privat.',
+        'Membimbing project penelitian mahasiswa S2 dari London dalam pengembangan perangkat cerdas Smart Trash Bin AI yang diselesaikan dalam waktu 1 bulan.',
       ],
       cvExp2Role: 'Asisten Peneliti',
       cvExp2Org: 'Lab Embedded Politeknik Negeri Kupang',
