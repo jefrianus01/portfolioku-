@@ -330,13 +330,6 @@
     if (sub) sub.textContent = t.gallerySubtitle;
     if (!grid) return;
 
-    const waveSvg = `
-      <svg class="ed-geo-wave-svg" viewBox="0 0 92 28" fill="none" aria-hidden="true">
-        <path d="M2 7C8 2 14 12 20 7C26 2 32 12 38 7C44 2 50 12 56 7C62 2 68 12 74 7C80 2 86 12 90 7" stroke="#f5b74f" stroke-width="2" stroke-linecap="round"/>
-        <path d="M2 16C8 11 14 21 20 16C26 11 32 21 38 16C44 11 50 21 56 16C62 11 68 21 74 16C80 11 86 21 90 16" stroke="#f2a7be" stroke-width="2" stroke-linecap="round"/>
-      </svg>
-    `;
-
     const feat = GALLERY_ITEMS[0];
     const numItems = [GALLERY_ITEMS[1], GALLERY_ITEMS[2], GALLERY_ITEMS[3]];
     const spot = GALLERY_ITEMS[4];
@@ -351,9 +344,9 @@
             <div class="ed-geo-dots" aria-hidden="true">
               <span></span><span></span><span></span><span></span><span></span><span></span>
             </div>
-            <h3 style="margin:0 0 0.5rem;font-size:1.5rem;font-weight:800;color:#fff;">${t.spreadHeading}</h3>
-            <p style="margin:0 0 1rem;font-size:0.92rem;color:#cbd5e1;max-width:46ch;">${t.spreadSub}</p>
-            ${waveSvg}
+            <h3 class="ed-spread-title">${t.spreadHeading}</h3>
+            <p class="ed-spread-sub">${t.spreadSub}</p>
+            <div class="ed-accent-bar" aria-hidden="true"></div>
           </div>
           <article class="ed-featured-card" data-gallery-idx="0" tabindex="0" role="button" aria-label="${feat.title[lang]}">
             <img src="${feat.src}" alt="${feat.title[lang]}" class="ed-featured-thumb" loading="lazy" />
