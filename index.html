@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jefrianus Tanggur (Jefry) — R&amp;D Engineer • Robotics, IoT &amp; AI</title>
+    <meta
+      name="description"
+      content="Portfolio of Jefrianus Tanggur (Jefry), R&D Engineer & Technical Trainer in Robotics, IoT, and AI from Politeknik Negeri Kupang."
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%230ea5e9'/%3E%3Cstop offset='100%25' stop-color='%230284c7'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' fill='%23fff' font-family='sans-serif' font-weight='800' font-size='25'%3EJT%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="./assets/index-CtUGXtYQ.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/lucide-vendor-CBP8S-8F.js">
+    <link rel="modulepreload" crossorigin href="./assets/three-vendor-teT5tWdT.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-DSCG01ac.css">
+  </head>
+  <body class="intro-locked">
+    <!-- Serene Sky-Blue & Cloud-White Three.js Wave & Constellation Atmosphere -->
+    <canvas id="sky-horizon-canvas" aria-hidden="true"></canvas>
+    <div id="sky-cursor-glow" class="sky-cursor-glow" aria-hidden="true"></div>
+
+    <!-- Subtle Floating Interactive Sky Atmosphere Dock -->
+    <div class="sky-dock" role="region" aria-label="Interactive Sky Controls">
+      <button type="button" id="sky-ripple-btn" class="sky-dock-ripple" title="Send 3D Sky Ripple">
+        <span class="sky-dock-dot"></span>
+        <span>Ripple Sky</span>
+      </button>
+      <div class="sky-dock-modes" role="group" aria-label="Sky Mode">
+        <button type="button" class="sky-mode-btn is-active" data-sky-mode="aurora">Aurora</button>
+        <button type="button" class="sky-mode-btn" data-sky-mode="calm">Calm</button>
+        <button type="button" class="sky-mode-btn" data-sky-mode="pulse">Pulse</button>
+      </div>
+    </div>
+
+    <!-- Smooth Letter-by-Letter Opening Curtain (Name Only) -->
+    <div id="intro-curtain" class="intro-curtain" role="dialog" aria-label="Jefrianus Tanggur">
+      <div class="intro-glow" aria-hidden="true"></div>
+
+      <div class="intro-stage">
+        <div class="intro-name-wrap" aria-label="Jefrianus Tanggur">
+          <div id="intro-first-name" class="intro-name-line"></div>
+          <div id="intro-last-name" class="intro-name-line intro-name-line--sky"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Page -->
+    <div class="site-wrapper">
+      <header class="site-header">
+        <div class="container header-inner">
+          <a href="#top" class="brand">
+            <span class="brand-badge">JT</span>
+            <span class="brand-text">Jefrianus Tanggur</span>
+          </a>
+
+          <nav class="main-nav" aria-label="Primary Navigation">
+            <a href="#about" data-i18n="nav.about">About</a>
+            <a href="#projects" data-i18n="nav.projects">Projects</a>
+            <a href="#github" data-i18n="nav.github">GitHub</a>
+            <a href="#skills" data-i18n="nav.skills">Tech Stack</a>
+            <a href="#connect" data-i18n="nav.connect">Connect</a>
+          </nav>
+
+          <div class="header-actions">
+            <button type="button" id="replay-intro-btn" class="header-ghost-btn desktop-only">
+              <i data-lucide="sparkles" style="width:14px;height:14px"></i>
+              <span data-i18n="nav.replayIntro">Replay Intro</span>
+            </button>
+            <div class="lang-pill" role="group" aria-label="Language">
+              <button type="button" class="lang-btn is-active" data-lang="en">EN</button>
+              <button type="button" class="lang-btn" data-lang="id">ID</button>
+            </div>
+            <button
+              type="button"
+              id="mobile-menu-btn"
+              class="mobile-menu-btn"
+              aria-label="Open menu"
+              aria-expanded="false"
+            >
+              <i data-lucide="menu" style="width:18px;height:18px"></i>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#github" data-i18n="nav.github">GitHub</a>
+        <a href="#skills" data-i18n="nav.skills">Tech Stack</a>
+        <a href="#connect" data-i18n="nav.connect">Connect</a>
+        <button type="button" id="mobile-replay-btn" class="mobile-replay-btn">
+          <span data-i18n="nav.replayIntro">Replay Intro</span>
+        </button>
+      </div>
+
+      <main id="top">
+        <!-- BALANCED 2-COLUMN HERO -->
+        <section class="hero">
+          <div class="container hero-grid">
+            <div class="hero-copy">
+              <div class="location-tag">
+                <span class="status-dot"></span>
+                <span data-i18n="hero.kicker">Kupang, NTT · Politeknik Negeri Kupang Alumnus</span>
+              </div>
+
+              <h1 id="hero-animated-name" class="hero-title" aria-label="Jefrianus Tanggur">
+                <span id="hero-first-name" class="hero-line"></span>
+                <span id="hero-last-name" class="hero-line hero-line--sky"></span>
+              </h1>
+
+              <p class="hero-role" data-i18n="hero.role">
+                R&amp;D Engineer &amp; Technical Trainer (Robotics, IoT, &amp; AI) | Computer &amp; Network Engineering Alumnus
+              </p>
+
+              <p class="hero-summary" data-i18n="hero.summary">
+                I am a hardware and software technology professional with a background in Computer and Network Engineering from Politeknik Negeri Kupang. Currently working as an R&amp;D Engineer in Kupang, I design custom hardware prototypes, build high-performance backend systems, and deliver containerized deployments.
+              </p>
+
+              <div class="hero-actions">
+                <a href="#projects" class="btn-primary">
+                  <span data-i18n="hero.ctaWork">View Selected Work</span>
+                  <i data-lucide="arrow-right" style="width:16px;height:16px"></i>
+                </a>
+                <a
+                  href="https://github.com/jefrianus01"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-outline"
+                >
+                  <i data-lucide="folder-git-2" style="width:16px;height:16px"></i>
+                  <span data-i18n="hero.ctaGithub">GitHub @jefrianus01</span>
+                </a>
+              </div>
+
+              <div class="hero-sky-hint">
+                <i data-lucide="sparkles" style="width:14px;height:14px;color:var(--sky-600)"></i>
+                <span data-i18n="hero.skyHint">
+                  Move your cursor or tap anywhere on the sky for interactive 3D waves &amp; constellations.
+                </span>
+              </div>
+            </div>
+
+            <!-- Clean Cloud-White Profile & Capabilities Card -->
+            <aside class="hero-profile-card">
+              <div class="profile-card-head">
+                <img
+                  id="hero-avatar"
+                  src="https://avatars.githubusercontent.com/u/162419313?v=4"
+                  alt="Jefrianus Tanggur"
+                  class="profile-avatar"
+                />
+                <div>
+                  <div class="profile-name">Jefrianus Tanggur <span class="profile-nick">(Jefry)</span></div>
+                  <div class="profile-sub">R&amp;D Engineer · Kupang, NTT</div>
+                </div>
+              </div>
+
+              <div class="domain-grid">
+                <div class="domain-item">
+                  <div class="domain-icon"><i data-lucide="cpu" style="width:17px;height:17px"></i></div>
+                  <div class="domain-title">Robotics &amp; MCU</div>
+                  <div class="domain-sub">C++, Arduino, ESP32, RPi</div>
+                </div>
+                <div class="domain-item">
+                  <div class="domain-icon"><i data-lucide="sparkles" style="width:17px;height:17px"></i></div>
+                  <div class="domain-title">Edge AI &amp; Vision</div>
+                  <div class="domain-sub">YOLO, MediaPipe, TensorRT</div>
+                </div>
+                <div class="domain-item">
+                  <div class="domain-icon"><i data-lucide="globe" style="width:17px;height:17px"></i></div>
+                  <div class="domain-title">Web &amp; Databases</div>
+                  <div class="domain-sub">Laravel, React, Vue, SQL</div>
+                </div>
+                <div class="domain-item">
+                  <div class="domain-icon domain-icon--amber"><i data-lucide="box" style="width:17px;height:17px"></i></div>
+                  <div class="domain-title">Cloud &amp; 3D CAD</div>
+                  <div class="domain-sub">Docker, Firebase, FreeCAD</div>
+                </div>
+              </div>
+
+              <div class="profile-card-foot">
+                <span>Live Web Deployments</span>
+                <div class="mini-domains-links">
+                  <a href="https://risetterapan.com/Project2024/index.html" target="_blank" rel="noopener noreferrer">risetterapan.com</a>
+                  <a href="https://sdilolang.my.id" target="_blank" rel="noopener noreferrer">sdilolang.my.id</a>
+                  <a href="https://tunasjaya.my.id/" target="_blank" rel="noopener noreferrer">tunasjaya.my.id</a>
+                </div>
+                <span class="profile-foot-social-label">Social &amp; Direct Contact</span>
+                <div class="mini-social-links">
+                  <a href="https://wa.me/6282233830754" target="_blank" rel="noopener noreferrer" class="social-pill social-pill--wa">
+                    <svg viewBox="0 0 24 24" width="13" height="13" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35M12.05 21.79c-1.77 0-3.51-.48-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37A9.86 9.86 0 0 1 2.18 11.9c0-5.45 4.43-9.88 9.88-9.88 2.64 0 5.12 1.03 6.98 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.43 9.88-9.88 9.88M20.52 3.45A11.82 11.82 0 0 0 12.05 0C5.46 0 .1 5.36.1 11.94c0 2.1.55 4.16 1.6 5.97L0 24l6.26-1.64a11.93 11.93 0 0 0 5.79 1.47h.01c6.59 0 11.95-5.36 11.95-11.94 0-3.19-1.24-6.19-3.49-8.44"/></svg>
+                    <span>WhatsApp · 082233830754</span>
+                  </a>
+                  <a href="https://www.instagram.com/jefritgr_" target="_blank" rel="noopener noreferrer" class="social-pill social-pill--ig">
+                    <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                    <span>@jefritgr_</span>
+                  </a>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <!-- 01 ABOUT & FOCUS -->
+        <section id="about" class="section">
+          <div class="container">
+            <div class="section-header reveal-on-scroll">
+              <span class="section-eyebrow" data-i18n="about.index">01 · ABOUT</span>
+              <h2 class="section-title" data-i18n="about.title">Profile &amp; Engineering Focus</h2>
+              <p class="section-lead" data-i18n="about.lead"></p>
+            </div>
+
+            <div class="about-layout reveal-on-scroll">
+              <div class="about-left-col">
+                <div class="clean-card info-block">
+                  <div class="info-icon"><i data-lucide="graduation-cap" style="width:20px;height:20px"></i></div>
+                  <div>
+                    <div class="info-kicker" data-i18n="about.educationSub">Computer &amp; Network Engineering Alumnus</div>
+                    <h3 class="info-title" data-i18n="about.educationTitle">Politeknik Negeri Kupang</h3>
+                    <p class="info-desc" data-i18n="about.educationBody"></p>
+                  </div>
+                </div>
+
+                <div class="clean-card info-block info-block--warm">
+                  <div class="info-icon info-icon--amber"><i data-lucide="compass" style="width:20px;height:20px"></i></div>
+                  <div>
+                    <div class="info-kicker">Timor &amp; Flores</div>
+                    <h3 class="info-title" data-i18n="about.beyondTitle">Beyond Tech — Timor &amp; Flores</h3>
+                    <p class="info-desc" data-i18n="about.beyondBody"></p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pillars-grid" id="pillars-list"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 02 SELECTED PROJECTS -->
+        <section id="projects" class="section">
+          <div class="container">
+            <div class="section-header-row reveal-on-scroll">
+              <div>
+                <span class="section-eyebrow" data-i18n="projects.index">02 · SELECTED WORK</span>
+                <h2 class="section-title" data-i18n="projects.title">Selected Web Platforms &amp; R&amp;D Builds</h2>
+                <p class="section-sub" data-i18n="projects.subtitle"></p>
+              </div>
+
+              <div class="filter-tabs" id="project-filters" role="tablist">
+                <button type="button" class="filter-tab is-active" data-filter="all" data-i18n="projects.filters.all">All Work</button>
+                <button type="button" class="filter-tab" data-filter="web" data-i18n="projects.filters.web">Web Dev</button>
+                <button type="button" class="filter-tab" data-filter="robotics" data-i18n="projects.filters.robotics">Robotics &amp; IoT</button>
+                <button type="button" class="filter-tab" data-filter="ai" data-i18n="projects.filters.ai">AI &amp; Vision</button>
+              </div>
+            </div>
+
+            <div class="featured-web-grid reveal-on-scroll" id="featured-projects-grid"></div>
+            <div class="compact-projects-grid reveal-on-scroll" id="compact-projects-list"></div>
+          </div>
+        </section>
+
+        <!-- 03 GITHUB -->
+        <section id="github" class="section">
+          <div class="container">
+            <div class="section-header-row reveal-on-scroll">
+              <div>
+                <span class="section-eyebrow" data-i18n="github.index">03 · OPEN SOURCE</span>
+                <h2 class="section-title" data-i18n="github.title">Open Source on GitHub</h2>
+                <p class="section-sub" data-i18n="github.subtitle"></p>
+              </div>
+
+              <a
+                href="https://github.com/jefrianus01"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="clean-card gh-user-pill"
+              >
+                <img
+                  id="gh-avatar"
+                  src="https://avatars.githubusercontent.com/u/162419313?v=4"
+                  alt="Jefrianus Tanggur"
+                />
+                <div>
+                  <strong id="gh-display-name">@jefrianus01</strong>
+                  <span id="gh-meta-line">NTT · 14 public + private repos</span>
+                </div>
+                <i data-lucide="arrow-up-right" style="width:16px;height:16px;color:var(--sky-600)"></i>
+              </a>
+            </div>
+
+            <div class="gh-toolbar reveal-on-scroll">
+              <input id="gh-search-input" type="search" class="search-box" placeholder="Search repositories..." />
+              <div class="filter-tabs" id="gh-lang-filters"></div>
+            </div>
+
+            <div class="repos-grid reveal-on-scroll" id="github-repos-list"></div>
+
+            <div class="clean-card private-repos-banner reveal-on-scroll">
+              <div class="private-repos-copy">
+                <div class="info-icon"><i data-lucide="lock" style="width:18px;height:18px"></i></div>
+                <div>
+                  <h3 class="private-repos-title" data-i18n="github.privateCardTitle">Private &amp; Client Repositories</h3>
+                  <p class="private-repos-desc" data-i18n="github.privateCardDesc">
+                    Beyond the public repositories shown above, many industrial IoT firmware, robotics controllers, custom Laravel platforms, and AI systems are maintained in private repositories. Architecture walkthroughs are available on request.
+                  </p>
+                </div>
+              </div>
+              <a href="#connect" class="btn-outline" style="white-space:nowrap">
+                <span data-i18n="github.privateCardCta">Discuss via Discord</span>
+                <i data-lucide="arrow-right" style="width:15px;height:15px"></i>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- 04 TECH STACK -->
+        <section id="skills" class="section">
+          <div class="container">
+            <div class="section-header-row reveal-on-scroll">
+              <div>
+                <span class="section-eyebrow" data-i18n="skills.index">04 · TECH STACK</span>
+                <h2 class="section-title" data-i18n="skills.title">Tech Stack &amp; Capabilities</h2>
+                <p class="section-sub" data-i18n="skills.subtitle"></p>
+              </div>
+
+              <div class="clean-card skill-note-box">
+                <strong id="skill-note-title">Stack Note</strong>
+                <span id="skill-note-body" data-i18n="skills.hintDefault">
+                  Hover or click any technology to view how I apply it.
+                </span>
+              </div>
+            </div>
+
+            <div class="skills-grid reveal-on-scroll" id="skills-grid"></div>
+          </div>
+        </section>
+
+        <!-- 05 CONNECT -->
+        <section id="connect" class="section">
+          <div class="container">
+            <div class="section-header reveal-on-scroll">
+              <span class="section-eyebrow" data-i18n="connect.index">05 · CONNECT</span>
+              <h2 class="section-title" data-i18n="connect.title">Connect &amp; Collaborate</h2>
+              <p class="section-sub" data-i18n="connect.subtitle"></p>
+            </div>
+
+            <div class="connect-grid reveal-on-scroll">
+              <div class="clean-card connect-card">
+                <h3 class="connect-card-title" data-i18n="connect.discordTitle">Start a conversation on Discord</h3>
+                <p class="connect-card-desc" data-i18n="connect.discordDesc"></p>
+
+                <div class="topic-row" id="connect-topics"></div>
+                <textarea id="connect-brief-input" class="brief-input" rows="4"></textarea>
+
+                <div class="btn-row">
+                  <button type="button" id="copy-brief-btn" class="btn-primary">
+                    <i data-lucide="copy" style="width:15px;height:15px"></i>
+                    <span id="copy-brief-label" data-i18n="connect.copyBrief">Copy Greeting</span>
+                  </button>
+                  <a
+                    id="wa-direct-link"
+                    href="https://wa.me/6282233830754"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-outline btn-social-wa"
+                  >
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35M12.05 21.79c-1.77 0-3.51-.48-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37A9.86 9.86 0 0 1 2.18 11.9c0-5.45 4.43-9.88 9.88-9.88 2.64 0 5.12 1.03 6.98 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.43 9.88-9.88 9.88M20.52 3.45A11.82 11.82 0 0 0 12.05 0C5.46 0 .1 5.36.1 11.94c0 2.1.55 4.16 1.6 5.97L0 24l6.26-1.64a11.93 11.93 0 0 0 5.79 1.47h.01c6.59 0 11.95-5.36 11.95-11.94 0-3.19-1.24-6.19-3.49-8.44"/></svg>
+                    <span data-i18n="connect.chatWhatsapp">Chat WhatsApp</span>
+                  </a>
+                  <a
+                    href="https://www.instagram.com/jefritgr_"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-outline btn-social-ig"
+                  >
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                    <span data-i18n="connect.instagramCta">@jefritgr_</span>
+                  </a>
+                  <a
+                    href="https://github.com/jefrianus01"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-outline"
+                  >
+                    <span data-i18n="connect.openGithub">Open GitHub</span>
+                    <i data-lucide="arrow-up-right" style="width:15px;height:15px"></i>
+                  </a>
+                </div>
+              </div>
+
+              <div class="clean-card directory-card">
+                <a href="https://wa.me/6282233830754" target="_blank" rel="noopener noreferrer" class="dir-item dir-item--highlight">
+                  <div class="dir-item-main">
+                    <span class="dir-icon dir-icon--wa">
+                      <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35M12.05 21.79c-1.77 0-3.51-.48-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37A9.86 9.86 0 0 1 2.18 11.9c0-5.45 4.43-9.88 9.88-9.88 2.64 0 5.12 1.03 6.98 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.43 9.88-9.88 9.88M20.52 3.45A11.82 11.82 0 0 0 12.05 0C5.46 0 .1 5.36.1 11.94c0 2.1.55 4.16 1.6 5.97L0 24l6.26-1.64a11.93 11.93 0 0 0 5.79 1.47h.01c6.59 0 11.95-5.36 11.95-11.94 0-3.19-1.24-6.19-3.49-8.44"/></svg>
+                    </span>
+                    <div>
+                      <span class="dir-label">WhatsApp · Direct Message</span>
+                      <strong class="dir-title">0822-3383-0754</strong>
+                    </div>
+                  </div>
+                  <i data-lucide="arrow-up-right" style="width:16px;height:16px"></i>
+                </a>
+
+                <a href="https://www.instagram.com/jefritgr_" target="_blank" rel="noopener noreferrer" class="dir-item dir-item--highlight">
+                  <div class="dir-item-main">
+                    <span class="dir-icon dir-icon--ig">
+                      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                    </span>
+                    <div>
+                      <span class="dir-label">Instagram · Social Media</span>
+                      <strong class="dir-title">@jefritgr_</strong>
+                    </div>
+                  </div>
+                  <i data-lucide="arrow-up-right" style="width:16px;height:16px"></i>
+                </a>
+
+                <a href="https://risetterapan.com/Project2024/index.html" target="_blank" rel="noopener noreferrer" class="dir-item">
+                  <div>
+                    <span class="dir-label">Live Web · Applied IoT</span>
+                    <strong class="dir-title">AB Mix Nutrient Visualization</strong>
+                  </div>
+                  <i data-lucide="arrow-up-right" style="width:16px;height:16px"></i>
+                </a>
+
+                <a href="https://sdilolang.my.id" target="_blank" rel="noopener noreferrer" class="dir-item">
+                  <div>
+                    <span class="dir-label">Live Web · Laravel Portal</span>
+                    <strong class="dir-title">SDI Lolang (sdilolang.my.id)</strong>
+                  </div>
+                  <i data-lucide="arrow-up-right" style="width:16px;height:16px"></i>
+                </a>
+
+                <a href="https://tunasjaya.my.id/" target="_blank" rel="noopener noreferrer" class="dir-item">
+                  <div>
+                    <span class="dir-label">Live Web · Laravel Retail &amp; Rental</span>
+                    <strong class="dir-title">Toko Tunas Jaya (tunasjaya.my.id)</strong>
+                  </div>
+                  <i data-lucide="arrow-up-right" style="width:16px;height:16px"></i>
+                </a>
+
+                <a href="https://github.com/jefrianus01" target="_blank" rel="noopener noreferrer" class="dir-item">
+                  <div>
+                    <span class="dir-label">Open Source · Git / GitHub</span>
+                    <strong class="dir-title">github.com/jefrianus01</strong>
+                  </div>
+                  <i data-lucide="arrow-up-right" style="width:16px;height:16px"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container footer-inner">
+          <span data-i18n="connect.footerNote">Jefrianus Tanggur (Jefry) · Kupang, Nusa Tenggara Timur</span>
+          <div class="footer-links">
+            <a href="https://wa.me/6282233830754" target="_blank" rel="noopener noreferrer">WhatsApp: 082233830754</a>
+            <span>·</span>
+            <a href="https://www.instagram.com/jefritgr_" target="_blank" rel="noopener noreferrer">IG: @jefritgr_</a>
+            <span>·</span>
+            <a href="https://github.com/jefrianus01" target="_blank" rel="noopener noreferrer">GitHub: @jefrianus01</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <!-- Project Details Modal -->
+    <div id="arch-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-hidden="true">
+      <div class="modal-sheet">
+        <div class="modal-top">
+          <div>
+            <span id="modal-category" class="modal-cat">WEB</span>
+            <h3 id="modal-title" class="modal-title"></h3>
+            <p id="modal-subtitle" class="modal-sub"></p>
+          </div>
+          <button type="button" id="modal-close-btn" class="close-btn" aria-label="Close">
+            <i data-lucide="x" style="width:17px;height:17px"></i>
+          </button>
+        </div>
+        <p id="modal-desc" class="modal-body"></p>
+        <div class="modal-arch-box">
+          <div class="info-kicker">Architecture</div>
+          <p id="modal-arch" style="margin:0.3rem 0 0;font-size:0.92rem;color:var(--text-secondary)"></p>
+        </div>
+        <div id="modal-stack" class="tag-row"></div>
+        <div id="modal-links" class="btn-row"></div>
+      </div>
+    </div>
+
+  </body>
+</html>
