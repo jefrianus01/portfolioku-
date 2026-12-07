@@ -84,6 +84,30 @@
         id: 'Sesi penjelasan kode AI dan sistem cerdas kepada peserta dalam kegiatan kunjungan industri.',
       },
     },
+    {
+      src: './assets/images/gallery-speaker-smkn3.jpg',
+      badge: { en: 'Speaker · SMKN 3', id: 'Pemateri · SMKN 3' },
+      title: {
+        en: 'The Connected System — SMKN 3 Kota Kupang',
+        id: 'Pemateri IoT & Robotik — SMKN 3 Kota Kupang',
+      },
+      desc: {
+        en: 'Speaker at SMK Negeri 3 Kota Kupang (Logosi Institute, Oct 2026) on integrating hardware, networking, and software for IoT & Robotics.',
+        id: 'Pemateri di SMK Negeri 3 Kota Kupang (Logosi Institute, Okt 2026) bertema Integrasi Hardware, Jaringan, dan Software untuk IoT & Robotik.',
+      },
+    },
+    {
+      src: './assets/images/gallery-speaker-canossa.jpg',
+      badge: { en: 'Speaker · Canossa', id: 'Pemateri · Canossa' },
+      title: {
+        en: 'Robotics & Arduino Training for Teachers — SD Katolik Canossa',
+        id: 'Pemateri Pelatihan Robotik & Arduino — SD Katolik Canossa',
+      },
+      desc: {
+        en: 'Trainer for elementary school teachers (Logosi Institute × SD Katolik Canossa, Nov 2026) on Microcontrollers & Arduino programming.',
+        id: 'Pemateri pelatihan guru SD (Logosi Institute × SD Katolik Canossa, Nov 2026) bertema Introduction to Robotics & IoT serta pemrograman Arduino.',
+      },
+    },
   ];
 
   const I18N = {
@@ -335,7 +359,7 @@
     const feat = GALLERY_ITEMS[0];
     const numItems = [GALLERY_ITEMS[1], GALLERY_ITEMS[2], GALLERY_ITEMS[3]];
     const spot = GALLERY_ITEMS[4];
-    const stackItems = [GALLERY_ITEMS[5], GALLERY_ITEMS[6]];
+    const stackItems = [GALLERY_ITEMS[5], GALLERY_ITEMS[6], GALLERY_ITEMS[7], GALLERY_ITEMS[8]];
 
     grid.className = 'editorial-gallery reveal-on-scroll is-visible';
     grid.innerHTML = `
