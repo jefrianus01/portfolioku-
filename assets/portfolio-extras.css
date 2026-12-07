@@ -558,6 +558,7 @@ body {
   display: grid;
   grid-template-columns: 1fr 1.25fr;
   gap: 1.4rem;
+  align-items: start;
   background: #ffffff;
   border: 1px solid #e2e8f0;
   border-radius: 18px;
@@ -570,15 +571,15 @@ body {
 .ed-circle-spotlight {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
-  gap: 1rem;
+  justify-content: flex-start;
+  gap: 0.85rem;
   cursor: pointer;
 }
 
 .ed-circle-frame {
   position: relative;
   width: 100%;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 4 / 4.2;
   border-radius: 16px 16px 88px 16px;
   overflow: hidden;
   border: 2px solid #009fe3;
