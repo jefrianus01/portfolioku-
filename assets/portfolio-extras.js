@@ -2,86 +2,86 @@
   const GALLERY_ITEMS = [
     {
       src: './assets/images/gallery-exider-present.jpg',
-      badge: { en: 'AI & Robotics Talk', id: 'Presentasi AI & Robotik' },
+      badge: { en: 'Industrial Visit', id: 'Kunjungan Industri' },
       title: {
-        en: 'Edge AI Waste Sorting & Robotics Demo',
-        id: 'Demo Edge AI Pemilahan Sampah & Robotika',
+        en: 'Project Demo at Logosi Institute',
+        id: 'Demonstrasi Project di Logosi Institute',
       },
       desc: {
-        en: 'Presenting real-time AI classification and 3D-printed robotic hand integration at Exider Inovasi.',
-        id: 'Mempresentasikan klasifikasi AI real-time dan integrasi tangan robotik 3D-printed di Exider Inovasi.',
+        en: 'Demonstrating Edge AI and robotics projects to vocational school students during an industrial visit at Logosi Institute.',
+        id: 'Demonstrasi project AI dan robotika kepada siswa-siswi kunjungan industri di Logosi Institute.',
       },
     },
     {
       src: './assets/images/gallery-python-ai.jpg',
-      badge: { en: 'AI Coding Class', id: 'Kelas Coding AI' },
+      badge: { en: 'AI & Robotics', id: 'AI & Robotika' },
       title: {
-        en: 'Teaching Python, TensorFlow & ONNX on Raspberry Pi',
-        id: 'Mengajar Python, TensorFlow & ONNX di Raspberry Pi',
+        en: 'AI & Robotics Integration for SMK Students',
+        id: 'Kombinasi AI & Robotika untuk Siswa SMK',
       },
       desc: {
-        en: 'Live code walkthrough for computer vision and embedded AI deployment during intensive training.',
-        id: 'Bedah kode langsung untuk computer vision dan deployment AI tertanam pada sesi pelatihan intensif.',
+        en: 'Explaining how artificial intelligence and robotics work together to SMK students during an industrial visit.',
+        id: 'Menjelaskan kombinasi kecerdasan buatan (AI) dan robotika kepada siswa SMK dalam kunjungan industri.',
       },
     },
     {
       src: './assets/images/gallery-robot-hand.jpg',
-      badge: { en: 'Hardware Prototype', id: 'Prototipe Hardware' },
+      badge: { en: 'Robotics Demo', id: 'Demo Robotika' },
       title: {
-        en: '3D-Printed Robotic Hand & Smart Bin System',
-        id: 'Tangan Robotik 3D-Printed & Smart Bin AI',
+        en: 'Robotic Hand Project Demonstration',
+        id: 'Demonstrasi Project Tangan Robot',
       },
       desc: {
-        en: 'Calibrating ultrasonic sensors, actuators, and Raspberry Pi vision inference for live demonstration.',
-        id: 'Kalibrasi sensor ultrasonik, aktuator, dan inferensi visi Raspberry Pi sebelum sesi demonstrasi.',
+        en: 'Live demonstration of the 3D-printed robotic hand and sensor-driven automation project.',
+        id: 'Demonstrasi langsung project tangan robotik 3D-printed beserta sistem kendali sensornya.',
       },
     },
     {
       src: './assets/images/gallery-logosi-talk.jpg',
-      badge: { en: 'Public Speaking', id: 'Kelas Publik' },
+      badge: { en: 'Class & Expo', id: 'Class & Expo' },
       title: {
-        en: 'Robotics & Sensor Workshop at Kelas Logosi',
-        id: 'Workshop Robotika & Sensor di Kelas Logosi',
+        en: 'Robotics Class & Expo at Lippo Plaza Kupang',
+        id: 'Class & Expo Robotika di Lippo Plaza Kupang',
       },
       desc: {
-        en: 'Sharing practical microcontroller and ultrasonic distance-sensing concepts with young learners.',
-        id: 'Berbagi materi praktis mikrokontroler dan sistem sensor jarak ultrasonik bersama peserta Kelas Logosi.',
+        en: 'Delivering robotics material and hands-on simple robot practice during Class & Expo at Lippo Plaza Kupang.',
+        id: 'Class & Expo di Lippo Plaza Kupang, memberikan materi robotika serta praktik merakit robot sederhana.',
       },
     },
     {
       src: './assets/images/gallery-student-mentoring.jpg',
-      badge: { en: 'Trainer & Ekskul', id: 'Trainer & Ekskul' },
+      badge: { en: 'Industrial Visit', id: 'Kunjungan Industri' },
       title: {
-        en: 'School Robotics Extracurricular & Mentoring',
-        id: 'Ekskul Robotika Sekolah & Bimbingan Siswa',
+        en: 'Showcasing Class Projects to SMK Students',
+        id: 'Presentasi Project Kelas untuk Siswa SMK',
       },
       desc: {
-        en: 'Guiding students hands-on with microcontroller robot cars, sensors, and humanoid robotics prototypes.',
-        id: 'Membimbing siswa praktik langsung merakit robot mobil, sensor mikrokontroler, dan prototipe robot humanoid.',
+        en: 'Introducing and explaining robotics class projects to vocational high school students during an industrial visit.',
+        id: 'Menjelaskan berbagai project kelas robotika kepada siswa-siswi SMK dalam kegiatan kunjungan industri.',
       },
     },
     {
       src: './assets/images/gallery-abmix-lab.jpg',
-      badge: { en: 'IoT Research', id: 'Riset IoT' },
+      badge: { en: 'Final Project', id: 'Tugas Akhir' },
       title: {
-        en: 'AB Mix Hydroponic IoT Control System',
-        id: 'Sistem Kontrol Nutrisi Hidroponik AB Mix IoT',
+        en: 'AB Mix Hydroponic IoT (Final Project)',
+        id: 'Sistem Kontrol AB Mix IoT (Tugas Akhir)',
       },
       desc: {
-        en: 'Research prototype at Lab Embedded Politeknik Negeri Kupang for automated nutrient mixing and monitoring.',
-        id: 'Prototipe riset di Lab Embedded Politeknik Negeri Kupang untuk pencampuran nutrisi otomatis dan pemantauan IoT.',
+        en: 'My final-year diploma project at Politeknik Negeri Kupang for automated hydroponic AB Mix nutrient control.',
+        id: 'Menjadi tugas akhir saya dalam menyelesaikan pendidikan DIII Teknik Komputer dan Jaringan di Politeknik Negeri Kupang.',
       },
     },
     {
       src: './assets/images/gallery-ai-workshop.jpg',
-      badge: { en: 'Project Mentoring', id: 'Bimbingan Project' },
+      badge: { en: 'Industrial Visit', id: 'Kunjungan Industri' },
       title: {
-        en: 'Interactive AI & Robotics Project Mentoring',
-        id: 'Bimbingan Project AI & Robotika Interaktif',
+        en: 'Industrial Visit AI & Code Session',
+        id: 'Sesi AI & Coding Kunjungan Industri',
       },
       desc: {
-        en: 'Step-by-step debugging and architecture mentoring for students building applied AI & IoT projects.',
-        id: 'Pendampingan debugging dan arsitektur langkah demi langkah bagi peserta yang membangun project AI & IoT.',
+        en: 'Walking vocational students through applied AI and Python code during an industrial visit session.',
+        id: 'Sesi penjelasan kode AI dan sistem cerdas kepada peserta dalam kegiatan kunjungan industri.',
       },
     },
   ];
