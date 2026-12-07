@@ -23,6 +23,8 @@
     <link rel="modulepreload" crossorigin href="./assets/lucide-vendor-CBP8S-8F.js">
     <link rel="modulepreload" crossorigin href="./assets/three-vendor-teT5tWdT.js">
     <link rel="stylesheet" crossorigin href="./assets/index-DSCG01ac.css">
+    <link rel="stylesheet" href="./assets/portfolio-extras.css">
+    <script defer src="./assets/portfolio-extras.js"></script>
   </head>
   <body class="intro-locked">
     <!-- Serene Sky-Blue & Cloud-White Three.js Wave & Constellation Atmosphere -->
@@ -68,6 +70,7 @@
             <a href="#projects" data-i18n="nav.projects">Projects</a>
             <a href="#github" data-i18n="nav.github">GitHub</a>
             <a href="#skills" data-i18n="nav.skills">Tech Stack</a>
+            <a href="#gallery" data-extra-i18n="nav.gallery">Gallery</a>
             <a href="#connect" data-i18n="nav.connect">Connect</a>
           </nav>
 
@@ -98,6 +101,7 @@
         <a href="#projects" data-i18n="nav.projects">Projects</a>
         <a href="#github" data-i18n="nav.github">GitHub</a>
         <a href="#skills" data-i18n="nav.skills">Tech Stack</a>
+        <a href="#gallery" data-extra-i18n="nav.gallery">Gallery</a>
         <a href="#connect" data-i18n="nav.connect">Connect</a>
         <button type="button" id="mobile-replay-btn" class="mobile-replay-btn">
           <span data-i18n="nav.replayIntro">Replay Intro</span>
@@ -133,6 +137,14 @@
                   <i data-lucide="arrow-right" style="width:16px;height:16px"></i>
                 </a>
                 <a
+                  href="./assets/CV-Jefrianus-Tanggur.pdf"
+                  download="CV-Jefrianus-Tanggur.pdf"
+                  class="btn-outline"
+                >
+                  <i data-lucide="download" style="width:16px;height:16px"></i>
+                  <span id="hero-download-cv-label">Download CV (PDF)</span>
+                </a>
+                <a
                   href="https://github.com/jefrianus01"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -156,7 +168,7 @@
               <div class="profile-card-head">
                 <img
                   id="hero-avatar"
-                  src="https://avatars.githubusercontent.com/u/162419313?v=4"
+                  src="./assets/images/profile-red.jpg"
                   alt="Jefrianus Tanggur"
                   class="profile-avatar"
                 />
@@ -244,6 +256,8 @@
 
               <div class="pillars-grid" id="pillars-list"></div>
             </div>
+
+            <div id="cv-biodata-container" class="reveal-on-scroll"></div>
           </div>
         </section>
 
@@ -346,7 +360,19 @@
           </div>
         </section>
 
-        <!-- 05 CONNECT -->
+        <!-- 05 GALLERY -->
+        <section id="gallery" class="section">
+          <div class="container">
+            <div class="section-header reveal-on-scroll">
+              <span id="gallery-eyebrow" class="section-eyebrow">05 · GALLERY</span>
+              <h2 id="gallery-title" class="section-title">Documentation &amp; Training Gallery</h2>
+              <p id="gallery-subtitle" class="section-sub"></p>
+            </div>
+            <div id="gallery-grid" class="gallery-grid reveal-on-scroll"></div>
+          </div>
+        </section>
+
+        <!-- 06 CONNECT -->
         <section id="connect" class="section">
           <div class="container">
             <div class="section-header reveal-on-scroll">
@@ -497,6 +523,26 @@
         </div>
         <div id="modal-stack" class="tag-row"></div>
         <div id="modal-links" class="btn-row"></div>
+      </div>
+    </div>
+
+    <!-- Gallery Lightbox Modal -->
+    <div id="gallery-lightbox" class="lightbox-overlay" role="dialog" aria-modal="true" aria-hidden="true">
+      <div class="lightbox-dialog">
+        <div class="lightbox-img-wrap">
+          <img id="lightbox-img" src="" alt="" class="lightbox-img" />
+        </div>
+        <div class="lightbox-footer">
+          <div class="lightbox-caption">
+            <h4 id="lightbox-title"></h4>
+            <p id="lightbox-desc"></p>
+          </div>
+          <div class="lightbox-controls">
+            <button type="button" id="lightbox-prev" class="lightbox-nav-btn">Prev</button>
+            <button type="button" id="lightbox-next" class="lightbox-nav-btn">Next</button>
+            <button type="button" id="lightbox-close" class="lightbox-nav-btn">Close</button>
+          </div>
+        </div>
       </div>
     </div>
 
